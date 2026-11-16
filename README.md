@@ -138,6 +138,5 @@ The default `BUFFER_SIZE` of `get_next_line` (4096) is defined in `include/get_n
 - Static storage duration in C: https://en.cppreference.com/w/c/language/storage_duration
 - Linked-list fundamentals: https://www.geeksforgeeks.org/data-structures/linked-list/
 
-### AI Usage Disclosure
-
-AI assistance was used for code review and debugging guidance, for restructuring the Makefile, and for drafting the documentation. It was not used to replace manual implementation work on the C functions.
+---
+*Built at [42 Paris](https://42.fr) by [Yassmine Abdallah (@imyassmine)](https://github.com/imyassmine).*
